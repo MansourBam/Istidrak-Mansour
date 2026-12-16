@@ -1,0 +1,10 @@
+services:
+  istidrak-api:
+    build: .
+    image: istidrak-service:trial
+    ports:
+      - "8000:8000"
+    environment:
+      MODEL_PATH: ${MODEL_PATH:-artifacts/model.joblib}
+      MODEL_VERSION: ${MODEL_VERSION:-istidrak-lr-v0.1.0}
+      PRIORITY_THRESHOLD: ${PRIORITY_THRESHOLD:-0.70}
