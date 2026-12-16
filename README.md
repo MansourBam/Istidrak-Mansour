@@ -30,8 +30,8 @@ Istidrak is a containerized FastAPI service for classifying delivery exception p
 
 | `PRIORITY_THRESHOLD` | `POST /v1/predict` Response |
 | :--- | :--- |
-| `0.70` | `` |
-| `0.50` | `` |
+| `0.70` | N/A |
+| `0.50` | N/A |
 
 ## Quick Start
 
