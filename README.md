@@ -49,9 +49,6 @@ PRIORITY_THRESHOLD=0.70 docker compose up -d --force-recreate
 PRIORITY_THRESHOLD=0.50 docker compose up -d --force-recreate
 ```
 
-## Peer Review
-
-- Pull request and changes reviewed by [Sultan AL-Otaibi].
 
 ## Training-Program Attribution
 
