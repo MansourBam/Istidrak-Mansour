@@ -46,6 +46,6 @@ PRIORITY_THRESHOLD=0.50 docker compose up -d --force-recreate
 
 ## Review, Release Evidence, and Attribution
 - **PR & review note:** Self-review / branch updates in `MansourBam/Istidrak-Mansour` - verified `threshold_used` response behavior across `0.70` and `0.50` via container recreation and documented dataset/evaluation metrics in `README.md`.
-- **Actions run:** Pending/latest run in GitHub Actions for `MansourBam/Istidrak-Mansour` (see repository Actions tab).
-- **Commit & guide:** Commit `HEAD` (updated after final `git commit`) | Guide: SDAIA Academy Awlawiya challenge guide (December 2026).
+- **Actions run:** `PRIORITY_THRESHOLD` (`PR Quality, Tests & Image Verification #1`, `Dec 16, 23:54 GMT+3`, `2m 17s`, `feat/istidrak`) — https://github.com/MansourBam/Istidrak-Mansour/actions/runs/49902400786
+- **Commit & guide:** Commit `3e9fcc2dd89b6d943f79898c3624b2dec4620412` | Guide: SDAIA Academy Awlawiya challenge guide (December 2026).
 - **Originality & AI assistance:** Built for the Software Engineering Practices for AI Systems (Awlawiya) challenge by SDAIA Academy (December 2026). Data generated locally via `data/generate_data.py`; AI assistance was used for implementation, verification steps, and documentation.
